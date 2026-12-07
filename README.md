@@ -1,11 +1,7 @@
 <div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/wanranfengqiu-cyber/wanranfengqiu-cyber@main/assets/banner.png?v=20261207" width="100%" alt="孙余鹏 · Backend Engineer" />
-
-  <br />
-
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=20&amp;pause=1200&amp;color=60A5FA&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=Backend+Engineer+%7C+Agent+Direction;Agent+Harness+%2F+Context+Engineering;Java+%C3%97+RAG+%C3%97+Tool+Calling;Build+it%2C+measure+it%2C+ship+it." alt="Typing SVG" />
-  </a>
+  <h1>孙余鹏</h1>
+  <h3>Backend Engineer · Agent Direction</h3>
+  <p><strong>Agent Harness · Context Engineering · RAG</strong><br />Build reliable backends and useful agent systems.</p>
 
   <p>
     <a href="https://wanranfengqiu-cyber.github.io/">
