@@ -1,0 +1,71 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07101E"/>
+      <stop offset="0.55" stop-color="#090D18"/>
+      <stop offset="1" stop-color="#10102A"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 65) rotate(128) scale(300 300)">
+      <stop stop-color="#2563EB" stop-opacity="0.52"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 290) rotate(-45) scale(330 330)">
+      <stop stop-color="#7C3AED" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#7C3AED" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="textGrad" x1="55" y1="92" x2="545" y2="155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8FAFC"/>
+      <stop offset="0.58" stop-color="#DCE7FF"/>
+      <stop offset="1" stop-color="#8FB6FF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="500" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22D3EE"/>
+      <stop offset="0.55" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#9CB8FF" stroke-opacity="0.045"/>
+    </pattern>
+    <filter id="blur"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#blueGlow)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#violetGlow)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="23" stroke="#A8C4FF" stroke-opacity="0.13"/>
+
+  <g font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <text x="55" y="63" fill="#75D9FF" font-size="13" font-weight="700" letter-spacing="3.2">BACKEND ENGINEER · AGENT DIRECTION</text>
+    <text x="55" y="135" fill="url(#textGrad)" font-size="62" font-weight="800" letter-spacing="-1.8">孙余鹏</text>
+    <rect x="56" y="154" width="450" height="2.5" rx="1.25" fill="url(#line)"/>
+    <text x="55" y="190" fill="#B8C5DC" font-size="19" font-weight="500">Building reliable backends and useful agent systems.</text>
+    <text x="55" y="220" fill="#74829C" font-size="14" font-family="Consolas, monospace">Java / Python · Agent Harness · Context Engineering · RAG</text>
+
+    <g transform="translate(55 251)">
+      <rect width="150" height="28" rx="14" fill="#111B2D" stroke="#2D4368"/>
+      <circle cx="17" cy="14" r="4" fill="#5BE7D4"/>
+      <text x="30" y="19" fill="#A9B8D3" font-size="12" font-family="Consolas, monospace">OPEN TO WORK</text>
+    </g>
+    <text x="220" y="270" fill="#697790" font-size="12" font-family="Consolas, monospace">github.com/wanranfengqiu-cyber</text>
+  </g>
+
+  <g transform="translate(935 57)" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+    <circle cx="105" cy="98" r="87" fill="#0B1220" stroke="#2A477A" stroke-opacity="0.55"/>
+    <circle cx="105" cy="98" r="69" fill="none" stroke="#60A5FA" stroke-opacity="0.22" stroke-dasharray="3 8"/>
+    <circle cx="105" cy="98" r="53" fill="#0D1730" stroke="#7BA9FF" stroke-opacity="0.28"/>
+    <text x="105" y="106" text-anchor="middle" fill="#E9F1FF" font-size="34" font-weight="800" letter-spacing="1">SYP</text>
+    <text x="105" y="124" text-anchor="middle" fill="#7084A7" font-size="8" font-family="Consolas, monospace" letter-spacing="1.8">BUILD / MEASURE</text>
+
+    <g font-family="Consolas, monospace" font-size="10" fill="#A7B6D2">
+      <rect x="-10" y="25" width="58" height="24" rx="12" fill="#0B1220" stroke="#294369"/>
+      <text x="19" y="41" text-anchor="middle">BACKEND</text>
+      <rect x="131" y="44" width="58" height="24" rx="12" fill="#0B1220" stroke="#294369"/>
+      <text x="160" y="60" text-anchor="middle">AGENT</text>
+      <rect x="-18" y="142" width="42" height="24" rx="12" fill="#0B1220" stroke="#294369"/>
+      <text x="3" y="158" text-anchor="middle">RAG</text>
+      <rect x="154" y="141" width="48" height="24" rx="12" fill="#0B1220" stroke="#294369"/>
+      <text x="178" y="157" text-anchor="middle">MCP</text>
+    </g>
+  </g>
+</svg>
