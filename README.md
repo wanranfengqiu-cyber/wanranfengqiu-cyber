@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/wanranfengqiu-cyber/wanranfengqiu-cyber/main/assets/banner.png" width="100%" alt="孙余鹏 · Backend Engineer" />
+  <img src="https://cdn.jsdelivr.net/gh/wanranfengqiu-cyber/wanranfengqiu-cyber@main/assets/banner.png" width="100%" alt="孙余鹏 · Backend Engineer" />
 
   <br />
 
