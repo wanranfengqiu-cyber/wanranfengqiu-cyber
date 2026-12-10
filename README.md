@@ -1,7 +1,7 @@
 <div align="center">
   <h1>孙余鹏</h1>
-  <h3>Backend Engineer · Agent Direction</h3>
-  <p><strong>Agent Harness · Context Engineering · RAG</strong><br />Build reliable backends and useful agent systems.</p>
+  <h3>Backend Engineer · Java / Agent Systems</h3>
+  <p><strong>Java Backend · Agent Harness · RAG</strong><br />Build reliable Java services and practical AI systems.</p>
 
   <p>
     <a href="https://wanranfengqiu-cyber.github.io/">
@@ -20,13 +20,42 @@
 
 我更关注那些“模型之外”的工程问题：长任务如何保持上下文、工具调用失败后如何恢复、RAG 结果如何验证、异步链路如何保证一致性。喜欢把系统做成**可观测、可恢复、可验证**的工程闭环。
 
-- 🔭 当前方向：**Agent Harness / Context Engineering / RAG**
-- 🧠 近期实践：Session Tree、Checkpoint / Resume、Tool Calling、MCP、BM25、Outbox
+- 🔭 当前方向：**Java Backend / Agent Harness / RAG**
+- 🧠 近期实践：Spring Boot、OnlyOffice、审批流、Session Tree、Tool Calling、MCP、BM25
 - 🛠 工程偏好：先把问题拆清楚，再用数据验证方案是否真的更好
 - 📍 杭州 · 意向上海 / 杭州
 
 <br />
 
+## ⭐ Featured Project
+
+<table>
+  <tr>
+    <td>
+      <h3>合同智能审查系统 · Java / Spring Boot</h3>
+      <p>
+        基于原 Python/FastAPI 项目完成 Java 重构，打通 DOCX 模板标注、合同差异比对、字段校验、
+        异步审查、AI 法务审核、知识库 RAG、OnlyOffice 协同编辑、合同版本和两阶段审批流。
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vue_3-42B883?style=flat-square&logo=vuedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/OnlyOffice-FF6F3D?style=flat-square" />
+        <img src="https://img.shields.io/badge/RAG-0EA5E9?style=flat-square" />
+      </p>
+      <p>
+        <a href="https://github.com/wanranfengqiu-cyber/contract-review-lb">
+          <strong>查看项目源码与架构文档 →</strong>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br />
 ## 🧰 Tech Stack
 
 <div align="center">
@@ -40,6 +69,8 @@
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&amp;logo=mysql&amp;logoColor=white" />
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&amp;logo=redis&amp;logoColor=white" />
 <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&amp;logo=rabbitmq&amp;logoColor=white" />
+<img src="https://img.shields.io/badge/Flyway-CC0200?style=flat-square" />
+<img src="https://img.shields.io/badge/OnlyOffice-FF6F3D?style=flat-square" />
 
 **Agent & Retrieval**
 
@@ -66,6 +97,13 @@
 ## 🚀 Selected Projects
 
 <table>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/wanranfengqiu-cyber/contract-review-lb">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=wanranfengqiu-cyber&amp;repo=contract-review-lb&amp;theme=tokyonight&amp;hide_border=true&amp;bg_color=0D1117" alt="contract-review-lb" />
+      </a>
+    </td>
+  </tr>
   <tr>
     <td width="50%" align="center">
       <a href="https://github.com/wanranfengqiu-cyber/aftersales-agent">
